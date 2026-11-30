@@ -4,9 +4,9 @@ current_course:
   chapter: 线性表
   lesson: 链式存储
   topic_id: D02.04
-  next_task: P0182
+  next_task: P0183
   knowledge_file: knowledge/data_structure/D02.md
-last_motivation_date: '2026-11-26'
+last_motivation_date: '2026-11-30'
 progress:
   coverage: 0.1702127659574468
   mastery: 0.05319148936170213
@@ -79,13 +79,13 @@ progress:
       coverage: 0.0
       mastery: 0.0
 statistics:
-  learning_days: 20
+  learning_days: 21
   known_duration_minutes: 0
-  sessions_without_duration: 96
-  questions_answered: 191
-  attempts: 196
-  graded_attempts: 196
-  correct_rate: 0.6377551020408163
+  sessions_without_duration: 97
+  questions_answered: 192
+  attempts: 197
+  graded_attempts: 197
+  correct_rate: 0.6395939086294417
   open_mistakes: 2
   resolved_mistakes: 30
   repeated_mistakes: 12
@@ -96,14 +96,14 @@ statistics:
     C09: 0.5555555555555556
     C10: 0.6216216216216216
     D01: 0.7878787878787878
-    D02: 0.62
+    D02: 0.6274509803921569
 study_streak:
   current: 1
   longest: 4
-  last_study_date: '2026-11-26'
-last_session: '2026-11-26'
+  last_study_date: '2026-11-30'
+last_session: '2026-11-30'
 review:
   schedule:
     R0051: '2026-11-27'
     R0052: '2026-11-27'
-updated_at: '2026-11-26T15:09:46.392607+08:00'
+updated_at: '2026-11-30T22:11:52.194387+08:00'
